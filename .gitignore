@@ -1,0 +1,4 @@
+target/
+
+# AoC asks that puzzle inputs are not shared publicly
+**/input/input.txt
